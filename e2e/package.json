@@ -1,0 +1,11 @@
+{
+  "name": "chess-e2e",
+  "private": true,
+  "description": "Browser test: the published chess app under nyviken.se's Content-Security-Policy and sub-path",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  }
+}

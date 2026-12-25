@@ -361,3 +361,8 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Browser test output (e2e/)
+e2e/test-results/
+e2e/playwright-report/
+.scratch/

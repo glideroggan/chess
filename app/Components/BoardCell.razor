@@ -3,7 +3,7 @@
 @using app.Components
 
 <div class="p-0 spot @(IsWhite ? "white" : "black") @(Tinted ? "tint" : "") @(MovedTo ? "dotted" : "") @_checked"
-     ondragover="event.preventDefault();"
+     @ondragover:preventDefault="true"
      @ondrop="@(async e => await Drop(e))"
      @ondrop:preventDefault="true"
      @ondrop:stopPropagation="true">
